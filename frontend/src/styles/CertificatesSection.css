@@ -1,0 +1,39 @@
+.certs-section { padding:8px 0 32px; }
+.certs-header {
+  display:flex; align-items:flex-start;
+  justify-content:space-between; flex-wrap:wrap;
+  gap:16px; margin-bottom:24px;
+}
+.certs-header-left { display:flex; align-items:center; gap:14px; }
+.certs-icon {
+  width:52px; height:52px;
+  background:#fff3cc; border-radius:14px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:26px; flex-shrink:0; border:1px solid #ffe27a;
+}
+.certs-title {
+  font-family:Georgia,serif; font-size:22px;
+  font-weight:700; color:#1a1a2e; letter-spacing:-.03em;
+}
+.certs-sub { font-size:13px; color:#b0a8cc; font-family:'Nunito',sans-serif; margin-top:2px; }
+.certs-count-chip {
+  display:flex; flex-direction:column; align-items:center;
+  background:linear-gradient(135deg,#fff3cc,#ffe8a3);
+  border:1.5px solid #ffe27a; border-radius:14px; padding:10px 22px;
+}
+.certs-count-chip span:first-child {
+  font-family:Georgia,serif; font-size:26px; font-weight:700;
+  color:#c0890a; line-height:1;
+}
+.certs-count-chip span:last-child {
+  font-size:10px; font-weight:800; letter-spacing:.07em;
+  text-transform:uppercase; color:#a07020; font-family:'Nunito',sans-serif;
+}
+.certs-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:20px;
+}
+.certs-empty { text-align:center; padding:60px 20px; color:#b0a8cc; font-family:'Nunito',sans-serif; }
+.certs-empty-icon { font-size:48px; display:block; margin-bottom:12px; }
+.certs-empty p { font-size:14px; font-weight:600; }
